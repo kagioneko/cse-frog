@@ -1,0 +1,17 @@
+{
+ "number": 53,
+ "seed": 104497876,
+ "kind": "pixel",
+ "rows": [
+  ".W..W",
+  ".WP.W",
+  ".W..W",
+  ".WP.W",
+  ".W..W",
+  "WWWWW",
+  "WKWWW",
+  "WWWWP",
+  ".WWWW",
+  ".WWWW"
+ ]
+}
